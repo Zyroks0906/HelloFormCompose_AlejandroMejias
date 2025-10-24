@@ -55,7 +55,7 @@ Aplicación Android desarrollada con **Jetpack Compose** que implementa un formu
 
 ##  Capturas de pantalla
 
-![img.png](img.png)
+Tienes un readme con la captura de pantalla del proyecto en app/readme.md
 
 ## Autor
 
