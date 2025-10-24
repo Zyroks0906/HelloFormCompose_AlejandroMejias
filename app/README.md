@@ -53,7 +53,7 @@ Aplicación Android desarrollada con **Jetpack Compose** que implementa un formu
     - Usa el botón "Limpiar" para resetear
     - Rota el dispositivo para verificar la persistencia
 
-## 📸 Capturas de pantalla
+##  Capturas de pantalla
 
 ![img.png](img.png)
 
@@ -71,7 +71,7 @@ Proyecto académico - Desarrollo de aplicaciones Android con Jetpack Compose
 -  **+1 punto**: Ocultar teclado al saludar
 -  **+1 punto**: Contador de caracteres (máx. 20)
 
-**Puntos extra obtenidos: +3** 🎉
+**Puntos extra obtenidos: +3** 
 
 ---
 
