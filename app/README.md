@@ -27,7 +27,7 @@ Aplicación Android desarrollada con **Jetpack Compose** que implementa un formu
 - `animateColorAsState` para transiciones de color suaves
 - Spring animations con rebote natural
 
-## 🛠 Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - **Lenguaje**: Kotlin
 - **UI Framework**: Jetpack Compose
